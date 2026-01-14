@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Devices - IoT Device Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>My Devices</h1>
+            <button id="logoutBtn" class="btn btn-secondary">Logout</button>
+        </div>
+
+        <div class="card">
+            <h2>Pair New Device</h2>
+            <form id="pairForm">
+                <div class="form-group">
+                    <label for="deviceId">Device ID</label>
+                    <input type="text" id="deviceId" name="deviceId" placeholder="Enter device ID (e.g., GATE-01)"
+                        required>
+                </div>
+                <div class="form-group">
+                    <label for="pairCode">Pair Code</label>
+                    <input type="text" id="pairCode" name="pairCode" placeholder="Enter device pair code" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Pair Device</button>
+            </form>
+            <div id="pairMessage" class="message"></div>
+        </div>
+
+        <div class="devices-container">
+            <h2>Your Devices</h2>
+            <div id="devicesList"></div>
+        </div>
+    </div>
+    <script src="api.js"></script>
+    <script src="auth.js"></script>
+    <script src="devices.js"></script>
+</body>
+
+</html>

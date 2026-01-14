@@ -1,0 +1,16 @@
+{
+  "devices": [
+    {
+      "id": "device-123",
+      "secret": "PAIR-XYZ",
+      "state": {
+        "relay": false,
+        "led": 0
+      },
+      "ownerId": "1"
+    }
+  ],
+  "pairCodes": {
+    "PAIR-XYZ": "device-123"
+  }
+}

@@ -1,0 +1,13 @@
+build/
+dist/
+out/
+
+# Ignore Node.js packages
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignore IDE specific folders (VS Code)
+.vscode/
+.idea/

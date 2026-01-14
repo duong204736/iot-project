@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT Device Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>IoT Device Manager</h1>
+        <p>Welcome to the IoT Device Management System</p>
+        <div class="button-group">
+            <a href="login.html" class="btn btn-primary">Login</a>
+            <a href="register.html" class="btn btn-secondary">Register</a>
+        </div>
+    </div>
+    <script>
+        // Redirect to devices if already logged in
+        const token = localStorage.getItem('token');
+        if (token) {
+            window.location.href = 'devices.html';
+        }
+    </script>
+</body>
+
+</html>
